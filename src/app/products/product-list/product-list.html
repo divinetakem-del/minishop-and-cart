@@ -1,0 +1,53 @@
+<section class="catalog">
+  <h1>Catalog</h1>
+
+  <div class="controls">
+    <form (submit)="onSearchSubmit($event)" class="search-form">
+      <input
+        #searchInput
+        type="search"
+        placeholder="Search products..."
+        [value]="searchQuery()"
+        (input)="searchQuery.set(searchInput.value)"
+      />
+      <button type="submit">Search</button>
+    </form>
+
+    <select
+      #categorySelect
+      aria-label="Filter by category"
+      [value]="selectedCategory()"
+      (change)="onCategoryChange(categorySelect.value)"
+    >
+      <option value="">All categories</option>
+      @for (cat of api.categories(); track cat.slug) {
+        <option [value]="cat.slug">{{ cat.name }}</option>
+      }
+    </select>
+
+    <select
+      #sortSelect
+      aria-label="Sort by price"
+      [value]="sortOrder()"
+      (change)="onSortChange(sortSelect.value)"
+    >
+      <option value="">Default order</option>
+      <option value="asc">Price: Low to High</option>
+      <option value="desc">Price: High to Low</option>
+    </select>
+  </div>
+
+  @if (api.loading()) {
+    <app-loading />
+  } @else if (api.error(); as err) {
+    <app-error-message [message]="err" />
+  } @else if (api.products().length === 0) {
+    <p class="empty">No products found.</p>
+  } @else {
+    <div class="grid">
+      @for (product of api.products(); track product.id) {
+        <app-product-card [product]="product" (addToCart)="onAddToCart($event)" />
+      }
+    </div>
+  }
+</section>

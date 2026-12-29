@@ -1,0 +1,14 @@
+<article class="card">
+  <a [routerLink]="['/products', product().id]" class="thumb-link">
+    <img [src]="product().thumbnail" [alt]="product().title" />
+  </a>
+
+  <div class="card-body">
+    <p class="category">{{ product().category }}</p>
+    <h2>
+      <a [routerLink]="['/products', product().id]">{{ product().title }}</a>
+    </h2>
+    <p class="meta">{{ product().price | fcfa }} · ★ {{ product().rating }}</p>
+    <button type="button" (click)="onAdd()">Add to cart</button>
+  </div>
+</article>

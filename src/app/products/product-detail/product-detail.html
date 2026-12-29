@@ -1,0 +1,26 @@
+<section class="detail">
+  <a routerLink="/" class="back-link">← Back to catalog</a>
+
+  @if (api.loading()) {
+    <app-loading />
+  } @else if (api.error(); as err) {
+    <app-error-message [message]="err" />
+  } @else if (api.selectedProduct(); as product) {
+    <div class="detail-layout">
+      <div class="gallery">
+        @for (img of product.images; track img) {
+          <img [src]="img" [alt]="product.title" />
+        }
+      </div>
+
+      <div class="info">
+        <p class="category">{{ product.category }}</p>
+        <h1>{{ product.title }}</h1>
+        <p class="price">{{ product.price | fcfa }}</p>
+        <p class="meta">Rating: {{ product.rating }} / 5 · Stock: {{ product.stock }}</p>
+        <p class="description">{{ product.description }}</p>
+        <button type="button" (click)="addCurrentToCart()">Add to cart</button>
+      </div>
+    </div>
+  }
+</section>

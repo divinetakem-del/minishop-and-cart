@@ -1,1 +1,234 @@
-/* You can add global styles to this file, and also import other style files */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  color: #18181b;
+  background: #f8fafc;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #ffffff;
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.brand {
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  padding: 0.35rem 0.65rem;
+  border-radius: 6px;
+  background: #f4f4f5;
+  font-weight: 500;
+}
+
+.site-main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+  min-height: 70vh;
+}
+
+.site-footer {
+  border-top: 1px solid #e4e4e7;
+  background: #ffffff;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #52525b;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.5rem;
+  flex: 1 1 260px;
+}
+
+.search-form input,
+.controls select,
+button {
+  padding: 0.55rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d4d4d8;
+  font: inherit;
+}
+
+.search-form input {
+  flex: 1;
+  background: #ffffff;
+}
+
+button {
+  cursor: pointer;
+  background: #18181b;
+  color: #ffffff;
+  border-color: #18181b;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.thumb-link {
+  display: block;
+  background: #f4f4f5;
+  aspect-ratio: 4 / 3;
+}
+
+.thumb-link img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.card-body {
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.category {
+  margin: 0;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  color: #71717a;
+}
+
+.card-body h2 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.card-body h2 a {
+  text-decoration: none;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #3f3f46;
+}
+
+.card-body button {
+  margin-top: auto;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 0.5rem;
+}
+
+.gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  background: #f4f4f5;
+  border-radius: 8px;
+}
+
+.cart-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.cart-row {
+  background: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.item-info {
+  flex: 1 1 180px;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.error-box {
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.empty,
+.loading,
+.not-found {
+  padding: 2rem 1rem;
+  text-align: center;
+}
