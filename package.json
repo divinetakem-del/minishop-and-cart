@@ -2,12 +2,10 @@
   "name": "minishop-and-cart",
   "version": "0.0.0",
   "scripts": {
-    "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
-  },
+  "dev": "vite",
+  "build": "vite build",
+  "start": "node server.js"
+},
   "private": true,
   "packageManager": "npm@11.19.0",
   "dependencies": {

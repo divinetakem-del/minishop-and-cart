@@ -1,11 +1,37 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <link rel="icon" type="image/jpeg" href="/images/logo.jpg" />
   <meta charset="utf-8">
   <title>MinishopAndCart</title>
   <base href="/">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="icon" type="image/x-icon" href="favicon.ico">
+  
+  <!-- Dark Navy Top Navigation Bar -->
+<header class="navbar">
+  <div class="brand">
+    <img src="/images/logo.jpg" alt="" class="site-logo" />
+    <div class="brand-text">
+      <span class="brand-name">PRECIOUS &bull; BRYAN &bull; MANUELLA</span>
+      <span class="brand-sub">EST. 2026</span>
+    </div>
+  </div>
+
+  <nav class="nav-links">
+  </nav>
+</header>
+
+<!-- Main Page Layout: Cream Background -->
+<main class="page-wrapper">
+  <!-- Hero Banner -->
+  <section class="hero-banner">
+    <h1>Welcome to Minishop &amp; Cart - Curated<br />by <span>Precious, Bryan &amp; Manuella</span></h1>
+  </section>
+
+  <!-- Your existing catalog / router-outlet goes here -->
+  <router-outlet></router-outlet>
+</main>
 </head>
 <body>
   <app-root></app-root>

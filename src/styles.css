@@ -10,6 +10,12 @@ body {
   color: #18181b;
   background: #f8fafc;
 }
+.site-logo {
+  height: 50px;       /* Adjust size as needed */
+  width: auto;        /* Keeps proportions correct */
+  border-radius: 6px; /* Optional: slightly rounds the corners */
+  object-fit: contain;
+}
 
 a {
   color: inherit;
@@ -37,6 +43,42 @@ a {
   font-weight: 700;
   font-size: 1.15rem;
   text-decoration: none;
+}
+/* Top dark navy navbar buttons (Home, Products, Cart) */
+.navbar .nav-links a {
+  background-color: transparent;
+  color: #f5efe6;                  /* Clear cream/white text */
+  border: 1px solid #d4af7a;       /* Subtle gold border */
+  border-radius: 6px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.navbar .nav-links a:hover,
+.navbar .nav-links a.active {
+  background-color: #d4af7a;       /* Solid gold on hover/active */
+  color: #0f1a2c;                  /* Dark navy text for high contrast */
+}
+
+/* Second white bar buttons (Catalog, Cart (32) in ShopCart) */
+header:not(.navbar) a,
+nav:not(.nav-links) a,
+.shopcart-nav a {
+  background-color: #0f1a2c;       /* Dark navy button background */
+  color: #ffffff;                  /* White text */
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+header:not(.navbar) a:hover,
+nav:not(.nav-links) a:hover,
+.shopcart-nav a:hover {
+  background-color: #1c2d4a;       /* Slightly lighter navy on hover */
 }
 
 .nav-links {
@@ -231,4 +273,115 @@ button {
 .not-found {
   padding: 2rem 1rem;
   text-align: center;
+}
+/* Warm cream page background */
+body {
+  margin: 0;
+  background-color: #f8f5ee;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #111b2b;
+}
+
+/* Dark navy top navbar with gold bottom border */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0f1a2c;
+  border-bottom: 2px solid #d4af7a;
+  padding: 12px 32px;
+  color: #f5efe6;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.site-logo {
+  height: 44px;
+  width: auto;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #e6cfa5;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  color: #b8a483;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a {
+  color: #f5efe6;
+  text-decoration: none;
+  font-size: 0.95rem;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #e6cfa5;
+  border-bottom-color: #d4af7a;
+}
+
+/* Centered page wrapper */
+.page-wrapper {
+  max-width: 1200px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+/* Navy & gold hero banner */
+.hero-banner {
+  background: linear-gradient(135deg, #0b1628 0%, #16263f 100%);
+  border: 1px solid #d4af7a;
+  border-radius: 12px;
+  padding: 40px 24px;
+  text-align: center;
+  color: #ffffff;
+  margin-bottom: 28px;
+}
+
+.hero-banner h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 2rem;
+  line-height: 1.35;
+}
+
+.hero-banner h1 span {
+  color: #e6cfa5;
+}
+.add-to-cart-btn,
+button[type="button"] {
+  background-color: #0f1a2c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #1c2d4a;
 }
